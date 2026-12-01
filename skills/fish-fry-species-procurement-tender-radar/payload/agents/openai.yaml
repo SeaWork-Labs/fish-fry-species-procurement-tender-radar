@@ -1,0 +1,20 @@
+version: "1.0.0"
+display_name: "鱼苗鱼种采购招投标商机雷达"
+display_name_en: "Fish Fry and Fingerling Procurement Tender Radar"
+short_description: "鱼苗鱼种招中标快查，核验品种规格、检疫运输和金额口径"
+description: "查询鱼苗鱼种、水产苗种、种苗繁育及苗种供应相关招中标线索。默认全国近30天第1页，按需核验品种、规格、数量、苗种来源、生产资质、检验检疫、质量标准、运输暂养、交付地点、成活率约定、售后服务、验收和金额口径。区分淡水鱼苗、海水鱼苗、虾蟹苗种、贝类苗种、特种水产和苗种繁育项目。不把普通水产养殖、饲料采购、渔业执法装备或无明确鱼苗鱼种采购任务的通用苗木采购默认归入。分析默认近6个月并披露样本边界，不补造品种参数、数量、价格、成活率或中标结论。"
+default_prompt: "使用 $fish-fry-species-procurement-tender-radar 查询鱼苗鱼种采购招投标商机，默认全国近30天第1页，并按需核验品种、规格、检验检疫、运输暂养、验收和金额口径。"
+examples_zh:
+- "查询广东近30天鱼苗鱼种采购招投标商机，先展示第1页，并按淡水鱼苗、海水鱼苗、虾蟹苗种和贝类苗种分类。"
+- "核验我提供的鱼苗鱼种采购公告，整理品种、规格、数量、苗种来源、生产资质、检验检疫、运输暂养、交付地点、质量标准、验收和价格口径。"
+- "分析鱼苗鱼种采购招中标情况，未指定时间时默认近6个月，区分淡水、海水、虾蟹、贝类、特种水产和苗种繁育项目，并说明样本覆盖与金额可比性限制。"
+examples_en:
+- "Find fish-fry and fingerling tenders in Guangdong from the past 30 days, starting with page one and grouping freshwater fish, marine fish, shrimp and crab, and shellfish."
+- "Check my fish-fry procurement notice for species, specifications, quantities, source, production qualifications, inspection, transport, delivery location, quality standards, acceptance, and price basis."
+- "Analyze fish-fry and fingerling tenders and awards, defaulting to the past six calendar months when unspecified, separating freshwater, marine, shrimp and crab, shellfish, specialty species, and hatchery projects while disclosing coverage and price comparability limits."
+interface:
+  display_name: "鱼苗鱼种采购招投标商机雷达"
+  short_description: "鱼苗鱼种招中标快查，核验品种规格、检疫运输和金额口径"
+  icon_small: "./assets/icon.png"
+  icon_large: "./assets/icon.svg"
+  default_prompt: "使用 $fish-fry-species-procurement-tender-radar 查询鱼苗鱼种采购招投标商机，默认全国近30天第1页，并按需核验品种、规格、检验检疫、运输暂养、验收和金额口径。"
